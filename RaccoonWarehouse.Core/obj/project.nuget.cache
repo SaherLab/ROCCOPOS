@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CK8h2ISfWGo=",
+  "dgSpecHash": "oY0EqZ2UlSo=",
   "success": true,
-  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
+  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",

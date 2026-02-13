@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "aZHNmh08S8I=",
+  "dgSpecHash": "djWkjf4XmvA=",
   "success": true,
-  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
+  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",

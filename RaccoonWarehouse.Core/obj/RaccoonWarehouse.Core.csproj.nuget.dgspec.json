@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj": {}
+    "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj": {}
   },
   "projects": {
-    "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj": {
+    "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
+        "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
         "projectName": "RaccoonWarehouse.Core",
-        "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
+        "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\RaccoonWarehouse.Core.csproj",
         "packagesPath": "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\",
-        "outputPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Core\\obj\\",
+        "outputPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",
@@ -35,8 +35,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
-                "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj"
+              "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
+                "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj"
               }
             }
           }
@@ -82,14 +82,14 @@
         }
       }
     },
-    "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
+    "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+        "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
         "projectName": "RaccoonWarehouse.Domain",
-        "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+        "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
         "packagesPath": "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\",
-        "outputPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\obj\\",
+        "outputPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",

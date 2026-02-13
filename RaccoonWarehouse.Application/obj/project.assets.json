@@ -4817,11 +4817,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
+      "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
       "projectName": "RaccoonWarehouse.Application",
-      "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
+      "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Application\\RaccoonWarehouse.Application.csproj",
       "packagesPath": "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\",
-      "outputPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Application\\obj\\",
+      "outputPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",
@@ -4845,11 +4845,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Data\\RaccoonWarehouse.Data.csproj": {
-              "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Data\\RaccoonWarehouse.Data.csproj"
+            "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Data\\RaccoonWarehouse.Data.csproj": {
+              "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Data\\RaccoonWarehouse.Data.csproj"
             },
-            "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
-              "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj"
+            "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj": {
+              "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj"
             }
           }
         }

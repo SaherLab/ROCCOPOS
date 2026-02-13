@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wme1C7SeBRA=",
+  "dgSpecHash": "ZbjcD84UyKk=",
   "success": true,
-  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
     "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",

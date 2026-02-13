@@ -211,11 +211,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+      "projectUniqueName": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
       "projectName": "RaccoonWarehouse.Domain",
-      "projectPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+      "projectPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
       "packagesPath": "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\",
-      "outputPath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\obj\\",
+      "outputPath": "D:\\UW-Work\\ROCOPOS\\GIT-ROCOPOS\\ROCCOPOS\\RaccoonWarehouse.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\DevExpress 24.1\\Components\\Offline Packages",
