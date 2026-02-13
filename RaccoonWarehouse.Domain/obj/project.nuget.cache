@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "wme1C7SeBRA=",
+  "success": true,
+  "projectFilePath": "D:\\UW-Work\\ROCOPOS\\ROCOPOS\\RaccoonWarehouse.Domain\\RaccoonWarehouse.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\automapper\\14.0.0\\automapper.14.0.0.nupkg.sha512",
+    "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\microsoft.extensions.options\\8.0.0\\microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "C:\\Users\\Adil Mahmood Rana\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
